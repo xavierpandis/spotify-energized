@@ -5,7 +5,7 @@
   "main": "server.js",
   "type": "module",
   "scripts": {
-    "start": "node start.js"
+    "start": "node --env-file=.env server.js"
   },
   "author": "Xavier Pandis Garcia",
   "license": "ISC",
