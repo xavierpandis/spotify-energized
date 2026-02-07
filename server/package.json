@@ -1,0 +1,22 @@
+{
+  "name": "spotify-energized-server",
+  "version": "1.0.0",
+  "description": "Express server for application",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "author": "Xavier Pandis Garcia",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "body-parser": "^2.2.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "http-proxy-middleware": "^3.0.5",
+    "uuid": "^13.0.0"
+  }
+}
